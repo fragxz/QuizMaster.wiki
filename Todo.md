@@ -1,0 +1,4 @@
+- translate everything from german to english
+- clean up the script (minimize code)
+- optimize the script (faster, better accuracy, better GUI / result debugging)
+- drag & drop configurable areas for the elements: question, answer A / B / C
